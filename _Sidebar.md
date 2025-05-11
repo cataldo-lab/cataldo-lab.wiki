@@ -1,2 +1,0 @@
-_Home
-_Apuntes
