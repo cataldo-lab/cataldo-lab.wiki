@@ -1,5 +1,5 @@
 # Bienvenido a Wiki cataldo-lab
-Se contendrá aqui un resumen de todos los proyectos
+Se contendrá aqui un resumen de proyectos e información relavante
 
 ## Proyectos: 
 ### _GPS 2025-01_
